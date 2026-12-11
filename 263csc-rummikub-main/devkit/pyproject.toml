@@ -1,0 +1,19 @@
+[project]
+name = "rummikub-devkit"
+version = "0.1.0"
+description = "Local dev kit for the Rummikub course tournament — plain python3, no install needed"
+requires-python = ">=3.11"
+# no dependencies: the engine (rummikub/) is vendored in this folder and pure
+# stdlib; PyYAML is only needed if you drop a config.yaml next to devkit.py
+dependencies = []
+
+[project.scripts]
+rummikub-dev = "rummikub.devkit:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["rummikub"]
+py-modules = ["devkit"]
